@@ -823,7 +823,7 @@
                     // 老用户，直接登录
                     showToast('验证通过，欢迎回来', 1000);
                     sessionStorage.setItem('currentUser', JSON.stringify(userWithMac));
-                    setTimeout(() => window.location.href = '3d-home.html', 1000);
+                    setTimeout(() => window.location.href = 'au-t.html', 1000);
                     return;
                 }
 
@@ -899,7 +899,7 @@
                                 resetAttempts(username, currentMac);
                                 showToast('设备绑定成功，即将进入', 1500);
                                 sessionStorage.setItem('currentUser', JSON.stringify(matchedUser));
-                                setTimeout(() => window.location.href = '3d-home.html', 1500);
+                                setTimeout(() => window.location.href = 'au-t.html', 1500);
                             } else {
                                 showToast('绑定失败：' + bindResult.reason, 2000);
                             }
@@ -977,7 +977,7 @@
                         hideModal();
                         showToast('注册成功，即将进入星空', 1500);
                         sessionStorage.setItem('currentUser', JSON.stringify(newUser));
-                        setTimeout(() => window.location.href = '3d-home.html', 1500);
+                        setTimeout(() => window.location.href = 'au-t.html', 1500);
                     };
 
                     document.getElementById('cancelNewUser').onclick = hideModal;
